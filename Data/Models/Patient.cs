@@ -1,6 +1,6 @@
 ﻿using System.ComponentModel.DataAnnotations;
 
-namespace HealthCareAPI.Models;
+namespace DataExplorerAPI.Models;
 
 public partial class Patient
 {

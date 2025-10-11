@@ -1,7 +1,7 @@
-﻿using HealthCareAPI.Models;
+﻿using DataExplorerAPI.Models;
 using Microsoft.EntityFrameworkCore;
 
-namespace HealthCareAPI.Data;
+namespace DataExplorerAPI.Data;
 
 public partial class HealthDbContext : DbContext
 {

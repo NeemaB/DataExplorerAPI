@@ -1,9 +1,9 @@
-using HealthCareAPI.Data;
-using HealthCareAPI.Services;
+using DataExplorerAPI.Data;
+using DataExplorerAPI.Services;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 
-namespace HealthCareAPI.Controllers
+namespace DataExplorerAPI.Controllers
 {
     [ApiController]
     [Route("api/[controller]")]

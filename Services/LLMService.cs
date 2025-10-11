@@ -2,7 +2,7 @@ using Microsoft.Extensions.Options;
 using OpenAI;
 using OpenAI.Chat;
 
-namespace HealthCareAPI.Services
+namespace DataExplorerAPI.Services
 {
     public abstract class LLMService 
     {

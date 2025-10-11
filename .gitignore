@@ -104,6 +104,9 @@ StyleCopReport.xml
 *.svclog
 *.scc
 
+# Folders built by VSCode
+*.vscode/
+
 # Chutzpah Test files
 _Chutzpah*
 

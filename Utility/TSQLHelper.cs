@@ -1,8 +1,8 @@
 using System;
-using HealthCareAPI.Templates;
+using DataExplorerAPI.Templates;
 using Microsoft.EntityFrameworkCore;
 
-namespace HealthCareAPI.Utility
+namespace DataExplorerAPI.Utility
 {
     public static class TSQLHelper
     {

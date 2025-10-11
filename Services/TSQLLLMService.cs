@@ -1,10 +1,10 @@
 using System;
-using HealthCareAPI.Data;
-using HealthCareAPI.Templates;
-using HealthCareAPI.Utility;
+using DataExplorerAPI.Data;
+using DataExplorerAPI.Templates;
+using DataExplorerAPI.Utility;
 using Microsoft.Extensions.Options;
 
-namespace HealthCareAPI.Services
+namespace DataExplorerAPI.Services
 {
     public class TSQLLLMService : LLMService
  

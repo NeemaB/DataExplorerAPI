@@ -1,0 +1,6 @@
+@DataExplorerAPI_HostAddress = http://localhost:5205
+
+GET {{DataExplorerAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

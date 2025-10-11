@@ -1,4 +1,4 @@
-namespace HealthCareAPI.Templates;
+namespace DataExplorerAPI.Templates;
 
 public static class TSQLTemplates
 {
